@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Http\Requests\ProductFilterRequest;
 use App\Repositories\ProductRepository;
 use App\Services\ProductService;
 
@@ -14,10 +15,13 @@ class ProductController extends Controller
         $this->productRepository = $productRepository;
     }
 
-    public function index()
+    public function index(ProductFilterRequest $request)
     {
+        $filters = $request->validated();
+        $products = $this->productRepository->get($filters);
+
         return view('pages.products.index', [
-            'products' => $this->productRepository->get(request()->all()),
+            'products' => $products,
         ]);
     }
 
