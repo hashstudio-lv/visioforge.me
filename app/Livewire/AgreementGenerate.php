@@ -48,9 +48,11 @@ class AgreementGenerate extends Component
             'type' => ProductType::AGREEMENT,
         ];
 
+        $title = mb_substr($this->prompt, 0, 200);
+
         foreach (LaravelLocalization::getSupportedLocales() as $localeCode => $properties) {
             $data[$localeCode] = [
-                'title' => $this->prompt,
+                'title' => $title,
                 'description' => $this->agreement,
             ];
         }

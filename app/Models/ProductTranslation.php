@@ -34,6 +34,7 @@ class ProductTranslation extends Model
         return [
             'slug' => [
                 'source' => 'title',
+                'maxLength' => 240, // Leave space for the uniqueness suffix after transliteration.
                 'unique' => true,
             ],
         ];
