@@ -490,5 +490,16 @@
     "video": "video",
     "workspace": "darba telpa",
     "you use.": "jūs izmantojat.",
-    "© :year Powered by": "© :year Darbināts ar"
+    "© :year Powered by": "© :year Darbināts ar",
+    "Access is limited": "Piekļuve ierobežota",
+    "You don’t have permission to open this page. If you think you should have access, please contact us.": "Jums nav atļaujas atvērt šo lapu. Ja uzskatāt, ka tā ir kļūda, sazinieties ar mums.",
+    "Page not found": "Lapa nav atrasta",
+    "This link may be out of date. Try checking the address or start from the homepage.": "Šī saite, iespējams, ir novecojusi. Pārbaudiet adresi vai atgriezieties sākumlapā.",
+    "Your session expired": "Sesijas laiks ir beidzies",
+    "Go back, refresh the page and try again.": "Atgriezieties iepriekšējā lapā, atsvaidziniet to un mēģiniet vēlreiz.",
+    "Something went wrong": "Radās kļūda",
+    "The problem is on our side. Please try again in a few minutes. If it keeps happening, let us know.": "Problēma ir mūsu pusē. Pēc dažām minūtēm mēģiniet vēlreiz. Ja problēma atkārtojas, sazinieties ar mums.",
+    "Back to homepage": "Atgriezties sākumlapā",
+    "Contact us": "Sazināties ar mums",
+    "Go back": "Atpakaļ"
 }

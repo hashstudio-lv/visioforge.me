@@ -488,5 +488,16 @@
     "video": "video",
     "workspace": "spazio di lavoro",
     "you use.": "che usi.",
-    "© :year Powered by": "© :year Powered by"
+    "© :year Powered by": "© :year Powered by",
+    "Access is limited": "Accesso limitato",
+    "You don’t have permission to open this page. If you think you should have access, please contact us.": "Non hai il permesso di aprire questa pagina. Se pensi di dover avere accesso, contattaci.",
+    "Page not found": "Pagina non trovata",
+    "This link may be out of date. Try checking the address or start from the homepage.": "Il link potrebbe non essere più valido. Controlla l’indirizzo o riparti dalla pagina iniziale.",
+    "Your session expired": "Sessione scaduta",
+    "Go back, refresh the page and try again.": "Torna indietro, aggiorna la pagina e riprova.",
+    "Something went wrong": "Qualcosa è andato storto",
+    "The problem is on our side. Please try again in a few minutes. If it keeps happening, let us know.": "Il problema è da parte nostra. Riprova tra qualche minuto. Se il problema persiste, contattaci.",
+    "Back to homepage": "Torna alla home",
+    "Contact us": "Contattaci",
+    "Go back": "Indietro"
 }

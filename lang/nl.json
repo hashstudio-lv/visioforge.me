@@ -501,5 +501,16 @@
     "video": "Video",
     "workspace": "Arbeitsbereich",
     "you use.": "die Sie nutzen.",
-    "© :year Powered by": "© :year Powered by"
+    "© :year Powered by": "© :year Powered by",
+    "Access is limited": "Beperkte toegang",
+    "You don’t have permission to open this page. If you think you should have access, please contact us.": "Je hebt geen toegang tot deze pagina. Neem contact met ons op als je denkt dat dit niet klopt.",
+    "Page not found": "Pagina niet gevonden",
+    "This link may be out of date. Try checking the address or start from the homepage.": "Deze link is mogelijk verouderd. Controleer het adres of ga terug naar de startpagina.",
+    "Your session expired": "Je sessie is verlopen",
+    "Go back, refresh the page and try again.": "Ga terug, vernieuw de pagina en probeer het opnieuw.",
+    "Something went wrong": "Er ging iets mis",
+    "The problem is on our side. Please try again in a few minutes. If it keeps happening, let us know.": "Het probleem ligt bij ons. Probeer het over een paar minuten opnieuw. Laat het ons weten als het probleem aanhoudt.",
+    "Back to homepage": "Naar de startpagina",
+    "Contact us": "Neem contact op",
+    "Go back": "Terug"
 }

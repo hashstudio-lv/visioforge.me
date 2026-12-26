@@ -501,5 +501,16 @@
     "video": "Video",
     "workspace": "Arbeitsbereich",
     "you use.": "die Sie nutzen.",
-    "© :year Powered by": "© :year Powered by"
+    "© :year Powered by": "© :year Powered by",
+    "Access is limited": "Zugriff eingeschränkt",
+    "You don’t have permission to open this page. If you think you should have access, please contact us.": "Sie haben keine Berechtigung für diese Seite. Falls Sie das für einen Fehler halten, kontaktieren Sie uns bitte.",
+    "Page not found": "Seite nicht gefunden",
+    "This link may be out of date. Try checking the address or start from the homepage.": "Der Link ist möglicherweise veraltet. Prüfen Sie die Adresse oder beginnen Sie auf der Startseite.",
+    "Your session expired": "Ihre Sitzung ist abgelaufen",
+    "Go back, refresh the page and try again.": "Gehen Sie zurück, laden Sie die Seite neu und versuchen Sie es erneut.",
+    "Something went wrong": "Etwas ist schiefgelaufen",
+    "The problem is on our side. Please try again in a few minutes. If it keeps happening, let us know.": "Das Problem liegt bei uns. Bitte versuchen Sie es in ein paar Minuten erneut. Falls das Problem weiterhin besteht, melden Sie sich bei uns.",
+    "Back to homepage": "Zur Startseite",
+    "Contact us": "Kontakt",
+    "Go back": "Zurück"
 }

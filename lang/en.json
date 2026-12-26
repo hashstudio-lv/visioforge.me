@@ -490,5 +490,16 @@
     "video": "video",
     "workspace": "workspace",
     "you use.": "you use.",
-    "© :year Powered by": "© :year Powered by"
+    "© :year Powered by": "© :year Powered by",
+    "Access is limited": "Access is limited",
+    "You don’t have permission to open this page. If you think you should have access, please contact us.": "You don’t have permission to open this page. If you think you should have access, please contact us.",
+    "Page not found": "Page not found",
+    "This link may be out of date. Try checking the address or start from the homepage.": "This link may be out of date. Try checking the address or start from the homepage.",
+    "Your session expired": "Your session expired",
+    "Go back, refresh the page and try again.": "Go back, refresh the page and try again.",
+    "Something went wrong": "Something went wrong",
+    "The problem is on our side. Please try again in a few minutes. If it keeps happening, let us know.": "The problem is on our side. Please try again in a few minutes. If it keeps happening, let us know.",
+    "Back to homepage": "Back to homepage",
+    "Contact us": "Contact us",
+    "Go back": "Go back"
 }
